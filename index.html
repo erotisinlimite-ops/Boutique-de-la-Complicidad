@@ -1013,15 +1013,6 @@
   </div>
 </section>
 
-<section class="cats-esp" id="catalogos-especiales">
-  <div class="wrap">
-    <p class="section-title">Catálogos en PDF</p>
-    <p class="section-sub" id="catsEspSub">¿Buscas algo más específico? Pide el catálogo que te interesa y te lo enviamos por WhatsApp, junto con una recomendación personalizada.</p>
-    <div class="cats-esp-grid" id="catsEsp"></div>
-    <p class="cats-esp-ayuda"><a id="catsEspAyuda" href="#" target="_blank" rel="noopener" hidden>¿Prefieres asesoría personalizada? Escríbenos por WhatsApp</a></p>
-  </div>
-</section>
-
 <div class="wrap">
   <footer>
     <p id="igLine">Síguenos en <a class="ig" id="igLink" href="#" target="_blank" rel="noopener">Instagram</a></p>
@@ -1978,7 +1969,7 @@ iniciar();
       todoPintar();
     } catch (err){
       console.error("No se pudo cargar la tienda:", err);
-      $("tCats").innerHTML = estadoHTML(`No pudimos cargar la tienda en este momento. <a href="#catalogos-especiales">Mira los catálogos en PDF</a> o <a href="${waURL("Hola, quiero ver el catálogo.")}" data-wa target="_blank" rel="noopener">escríbenos por WhatsApp</a>.`);
+      $("tCats").innerHTML = estadoHTML(`No pudimos cargar la tienda en este momento. <a href="${waURL("Hola, quiero ver el catálogo.")}" data-wa target="_blank" rel="noopener">escríbenos por WhatsApp</a>.`);
     }
   }
   cargar();
